@@ -10,17 +10,17 @@ The Linux installation is out of the scope of this training
 
 Step 2: Install the dependencies
 
-`apt-get install bison openssl libssl-dev libasound2-dev libc6-dev`
+`apt-get install bison wget openssl libssl-dev libasound2-dev libc6-dev libxml2-dev libsqlite3-dev`
 
-`apt-get install libnewt-dev libncurses5-dev zlib1g-dev gcc g++ make`
-
-`apt-get install libusb-dev fxload perl`
+`apt-get install libnewt-dev libncurses5-dev zlib1g-dev gcc g++ make perl uuid-dev git subversion`
 
 Step 3: Download the source code
 
 `cd /usr/src`
 
 `wget http://downloads.digium.com/pub/asterisk/asterisk-1.15-current.tar.gz`
+
+`tar -xzvf asterisk-1.15-current.tar.gz `
 
 Step 4: Compile Asterisk 
 
