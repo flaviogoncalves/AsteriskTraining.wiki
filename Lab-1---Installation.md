@@ -10,9 +10,7 @@ The Linux installation is out of the scope of this training. Linux basic knowled
 
 Step 2: Install the dependencies
 
-`apt-get install bison wget openssl libssl-dev libasound2-dev libc6-dev libxml2-dev libsqlite3-dev`
-
-`apt-get install libnewt-dev libncurses5-dev zlib1g-dev gcc g++ make perl uuid-dev git subversion`
+`apt-get install bison wget openssl libssl-dev libasound2-dev libc6-dev libxml2-dev libsqlite3-dev libnewt-dev libncurses5-dev zlib1g-dev gcc g++ make perl uuid-dev git subversion`
 
 Step 3: Download the source code
 
