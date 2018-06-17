@@ -7,20 +7,27 @@ Step 1: Install Ubuntu 16.04 (you may use 32 or 64bits), for the examples I have
 Step 2: Install the dependencies
 
 `apt-get install bison openssl libssl-dev libasound2-dev libc6-dev`
+
 `apt-get install libnewt-dev libncurses5-dev zlib1g-dev gcc g++ make`
+
 `apt-get install libusb-dev fxload perl`
 
 Step 3: Download the source code
 
 `cd /usr/src`
+
 `wget http://downloads.digium.com/pub/asterisk/asterisk-1.15-current.tar.gz`
 
 Step 4: Compile Asterisk 
 
 `make`
+
 `make install`
+
 `make config`
+
 `make samples`
+
 
 Step 5: Test if Asterisk is running
 
