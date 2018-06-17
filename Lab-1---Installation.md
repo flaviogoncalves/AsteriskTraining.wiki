@@ -22,6 +22,8 @@ Step 3: Download the source code
 
 Step 4: Compile Asterisk 
 
+`cd asterisk*`
+
 `make`
 
 `make install`
