@@ -4,6 +4,10 @@ In this Lab we will learn how to install Asterisk step by step
 
 Step 1: Install Ubuntu 16.04 (you may use 32 or 64bits), for the examples I have used the 32 bit version
 
+you may download the image from http://releases.ubuntu.com/16.04
+
+The Linux installation is out of the scope of this training
+
 Step 2: Install the dependencies
 
 `apt-get install bison openssl libssl-dev libasound2-dev libc6-dev`
