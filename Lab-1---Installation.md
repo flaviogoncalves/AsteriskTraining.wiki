@@ -2,11 +2,11 @@ Downloading and Installing Asterisk (You can check the process in the correspond
 
 In this Lab we will learn how to install Asterisk step by step
 
-Step 1: Install Ubuntu 16.04 (you may use 32 or 64bits), for the examples I have used the 32 bit version
+Step 1: Install Ubuntu 16.04 in a virtual machine (you may use 32 or 64bits), for the examples I have used the 32 bit version. We have used Virtual Box for this training.
 
 you may download the image from http://releases.ubuntu.com/16.04
 
-The Linux installation is out of the scope of this training
+The Linux installation is out of the scope of this training. Linux basic knowledge is prerequisite for this training.
 
 Step 2: Install the dependencies
 
