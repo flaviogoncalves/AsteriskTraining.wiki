@@ -18,7 +18,7 @@ Step 3: Download the source code
 
 `wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz`
 
-`tar -xzvf asterisk-1.15-current.tar.gz `
+`tar -xzvf asterisk-15-current.tar.gz `
 
 Step 4: Compile Asterisk 
 
