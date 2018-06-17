@@ -24,14 +24,9 @@ Step 4: Compile Asterisk
 
 `cd asterisk*`
 
-`make`
+`./configure`
 
-`make install`
-
-`make config`
-
-`make samples`
-
+`make && make install && make config && make samples`
 
 Step 5: Test if Asterisk is running
 
