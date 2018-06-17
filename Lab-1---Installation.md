@@ -16,7 +16,7 @@ Step 3: Download the source code
 
 `cd /usr/src`
 
-`wget http://downloads.digium.com/pub/asterisk/asterisk-1.15-current.tar.gz`
+`wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-15-current.tar.gz`
 
 `tar -xzvf asterisk-1.15-current.tar.gz `
 
