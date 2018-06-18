@@ -5,34 +5,37 @@ Step 1: Move the sample file to sip.conf.default
 `cd /etc/asterisk `\
 `mv sip.conf sip.conf.default`
 
-Step 1: Configure the general options in the file /etc/asterisk/sip.conf
+Step 2: Configure the general options in the file /etc/asterisk/sip.conf
 
+Use your favorite editor to include the following lines in the beggining of the file
 
-Edite o arquivo sip.conf e inclua as seguintes linhas:
-[general]
-bindport = 5060
-bindaddr = 10.1.30.45 ;(use aqui o seu ip)
-context = dummy
-disallow = all
-allow = ulaw
-alwaysauthreject=yes
-allowguest=no
-Passo 2: Configure seus ramais SIP
-[zoiper]
-type=friend
-secret=#supersecret#
-host=dynamic
-qualify=yes
-directmedia=no
-context=from-internal
+`[general]`\
+`bindport = 5060`\
+`bindaddr = 0.0.0.0`\
+`context = dummy`\
+`disallow = all`\
+`allow = ulaw`\
+`alwaysauthreject=yes`\
+`allowguest=no`\
 
-[xlite]
-type=friend
-secret=#supersecret#
-host=dynamic
-qualify=yes
-directmedia=no
-context=from-internal
+Step 3: Configure your SIP extensions 
+
+`[zoiper]`\
+`type=friend`\
+`secret=#supersecret#`\
+`host=dynamic`\
+`qualify=yes`\
+`directmedia=no`\
+`context=from-internal`\
+
+`[xlite]`\
+`type=friend`\
+`secret=#supersecret#`\
+`host=dynamic`\
+`qualify=yes`\
+`directmedia=no`\
+`context=from-internal`\
+
 Passo 3: Configure seu xlite e pap2 como foi mostrado no vídeo do capítulo.
  
 Passo 4: Configure um tronco SIP para uma operadora. 
