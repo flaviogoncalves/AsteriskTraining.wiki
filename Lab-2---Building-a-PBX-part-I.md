@@ -2,8 +2,8 @@ SIP Extensions and trunks configuration
 
 Step 1: Move the sample file to sip.conf.default
 
-`cd /etc/asterisk \`
-`mv sip.conf sip.conf.default
+`cd /etc/asterisk `\
+`mv sip.conf sip.conf.default`
 
 Step 1: Configure the general options in the file /etc/asterisk/sip.conf
 
