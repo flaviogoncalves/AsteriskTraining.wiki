@@ -34,7 +34,7 @@ Step 5: Test if Asterisk is running
 
 Step 6: Stop the Asterisk process using:
 
-`cli>stop now`
+`cli>core stop now`
 
 Step 7: To start Asterisk in background use:
 
