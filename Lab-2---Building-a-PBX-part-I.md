@@ -1,5 +1,10 @@
 SIP Extensions and trunks configuration 
 
+Step 0: Remove chan_pjsip to avoide conflicts
+
+`cd /etc/asterisk`\
+`vi modules.conf`
+
 Step 1: Move the sample file to sip.conf.default
 
 `cd /etc/asterisk `\
