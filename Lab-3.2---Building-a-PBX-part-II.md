@@ -20,7 +20,7 @@ Step 3:  Dialing to the public network
 
 Let's create a route in this exercise. Access the route by dialing "9" first
 
-`exten=>_9.,1,dial(SIP/troncosip/${EXTEN:1},20,r)`
+`exten=>_9.,1,dial(SIP/siptrunk/${EXTEN:1},20,r)`
 
 Reload the dialplan again
 
@@ -36,7 +36,7 @@ Now let's create some new contexts in the dialplan. The context globals should b
 `OPERATOR=SIP/xlite`\
 `[from-pstn]`\
 `exten=s,1,dial(${OPERATOR},20)`\
-`[from-sip]`\
+`[from-siptrunk]`\
 `exten=9999,1,dial(${OPERATOR},20)`
 
 Step 4 - Testing incoming calls
