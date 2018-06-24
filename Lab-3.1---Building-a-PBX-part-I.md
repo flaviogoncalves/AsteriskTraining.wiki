@@ -61,7 +61,7 @@ At the end of the general section include the following lines.
 `host=sip.api4com.com`\
 `fromuser=1010`\
 `fromdomain=sip.api4com.com`\
-`context=from-sip`
+`context=from-siptrunk`
 
 Step 5: Check the creation of the extensions and trunks using 
 
