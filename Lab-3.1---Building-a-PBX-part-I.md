@@ -1,5 +1,7 @@
 SIP Extensions and trunks configuration 
 
+> Note: I have made two modification in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration. 
+
 Step 0: Remove chan_pjsip to avoide conflicts
 
 `cd /etc/asterisk`\
@@ -15,7 +17,7 @@ Step 2: Configure the general options in the file /etc/asterisk/sip.conf
 Use your favorite editor to include the following lines in the beggining of the file
 
 `[general]`\
-`udpbindaddr = 0.0.0.0`\
+`udpbindaddr = 0.0.0.0:5060`\
 `context = dummy`\
 `disallow = all`\
 `allow = ulaw`\
