@@ -34,8 +34,6 @@ Now let's create some new contexts in the dialplan. The context globals should b
 
 `[globals]`\
 `OPERATOR=SIP/xlite`\
-`[from-pstn]`\
-`exten=s,1,dial(${OPERATOR},20)`\
 `[from-siptrunk]`\
 `exten=9999,1,dial(${OPERATOR},20)`
 
