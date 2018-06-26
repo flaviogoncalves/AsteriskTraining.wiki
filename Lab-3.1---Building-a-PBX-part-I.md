@@ -15,8 +15,7 @@ Step 2: Configure the general options in the file /etc/asterisk/sip.conf
 Use your favorite editor to include the following lines in the beggining of the file
 
 `[general]`\
-`bindport = 5060`\
-`bindaddr = 0.0.0.0`\
+`udpbindaddr = 0.0.0.0`\
 `context = dummy`\
 `disallow = all`\
 `allow = ulaw`\
@@ -55,7 +54,7 @@ At the end of the general section include the following lines.
 `[siptrunk]`\
 `type=peer`\
 `defaultuser=1010`\
-`secret=supersecret`\
+`remotesecret=supersecret`\
 `port=5600`\
 `insecure=invite`\
 `host=sip.api4com.com`\
