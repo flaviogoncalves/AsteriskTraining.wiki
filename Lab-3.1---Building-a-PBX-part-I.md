@@ -1,6 +1,6 @@
 SIP Extensions and trunks configuration 
 
-> Note: I have made two modification in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration. 
+> Note: I have made two modifications in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration. 
 
 Step 0: Remove chan_pjsip to avoide conflicts
 
