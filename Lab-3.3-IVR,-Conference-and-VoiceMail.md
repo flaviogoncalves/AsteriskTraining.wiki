@@ -90,7 +90,7 @@ extensions.conf
 `[from-internal]`\
 `exten=>6000,1,Macro(stdexten,SIP/zoiper)`\
 `exten=>6001,1,Macro(stdexten,SIP/xlite)`\
-`exten=8,1,voicemailmain()`\
+`exten=8,1,voicemailmain()`
 
 Reload the dialplan (CLI>dialplan reload) and dial 8 to test the voicemail menu. 
 
