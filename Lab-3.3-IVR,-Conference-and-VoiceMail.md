@@ -24,6 +24,11 @@ To configure an autoattendant, use the commands below.
 
 We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the digits
 
+`[from-internal]`\
+`;Extension to simulate an incoming call
+`exten=>8,1,goto(aasiptrunk,9999,1)`
+
+
 `[from-siptrunk]`\
 `include=aasiptrunk`
 
@@ -31,9 +36,12 @@ We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the dig
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu1)`\
 `exten=>9999,n,WaitExten(10)`\
+`exten=>9999,n,set(TIMEOUT(response)=10`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>6000,1,Dial(SIP/zoiper)`\
 `exten=>6001,1,Dial(SIP/xlite)`
+
+When ready, dial 8 to hear the recording and choose 6001 to transfer the call to the extension 6001. 
 
 Step 3: Configuring an IVR
 
