@@ -8,14 +8,14 @@ To test music on hold type commands below
 
 Edit the file /etc/asterisk/extensions.conf and add the following configuration in the context [from-internal]
 
-`exten => 9100,1,Answer()`\
-`exten => 9100,n,MusicOnHold(default,30)`
+`exten => 8100,1,Answer()`\
+`exten => 8100,n,MusicOnHold(default,30)`
 
 > Note: Don't forget to reload the dialplan 
 
 `CLI>dialplan reload`
 
-Test by dialing 9100
+Test by dialing 8100
 
 2 - Blind Call Transfer 
 
