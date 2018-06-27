@@ -9,7 +9,7 @@ To test music on hold type commands below
 Edit the file /etc/asterisk/extensions.conf and add the following configuration in the context [from-internal]
 
 `exten => 9100,1,Answer()`\
-`exten => 9100,n,MusicOnHold(30)`
+`exten => 9100,n,MusicOnHold(default,30)`
 
 > Note: Don't forget to reload the dialplan 
 
