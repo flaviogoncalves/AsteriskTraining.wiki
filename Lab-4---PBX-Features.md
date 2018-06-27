@@ -23,6 +23,8 @@ We will test only the transfer executed by Asterisk. If you have phones supporti
 
 Change the value of the parameter _featuredigittimeout_ in the file _/etc/asterisk/features.conf_ this variable controls the time between digits. The standard value is 500ms, change it to 2000ms. 
 
+> Note: Use _module reload features_ to reload the features.conf
+
 To test the blind transfer, dial from one softphone to the other, now in the destination type #. You will hear the world "transfer". The dial an external number such as 913052345678 and again #. 
 
 3 - Consultative Call Transfer (Attended Transfer)
@@ -33,6 +35,8 @@ In the features.conf remove the remark from the atxfer and change accordingly
 
 `[featuremap]`\
 `atxfer => *2                   ; Attended transfer`
+
+> Note: Use _module reload features_ to reload the features.conf
 
 Dial from phone A to B, press *2 to transfer to the destination number (Use 9130523456789). After the second call is answered, hangup the phone.  
 
@@ -58,7 +62,7 @@ Edit the file /etc/asterisk/features.conf and remove the semicolon (;) from the 
 
 > Note: Don't forget to issue features reload to reload the features
 
-`> > CLI> module reload res_features.so`
+> Note: Use _module reload features_ to reload the features.conf
 
 Prepare your extensions for the Call Pickup adding the extensions in callgroups and pickupgroups
 
