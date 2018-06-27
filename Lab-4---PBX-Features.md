@@ -1,6 +1,6 @@
 Music On Hold
 
-1. To test music on hold type commands below
+1 - To test music on hold type commands below
 
 Edit the file /etc/asterisk/extensions.conf and add the following configuration in the context [from-internal]
 
