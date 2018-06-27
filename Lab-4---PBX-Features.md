@@ -1,4 +1,6 @@
-Before doing this lab add another extensions 6002, install a Blink softphone as an additional extension
+Lab Preparation:
+
+Before doing this lab add another extensions 6002, install a Blink softphone as an additional extension. In all Dial commands add the options 'tT' to enable transfers.
 
 1 - Music On Hold
 
