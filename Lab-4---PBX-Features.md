@@ -1,19 +1,21 @@
-Music On Hold
+Before doing this lab add another extensions 6002, install a Blink softphone as an additional extension
 
-1 - To test music on hold type commands below
+1 - Music On Hold
+
+To test music on hold type commands below
 
 Edit the file /etc/asterisk/extensions.conf and add the following configuration in the context [from-internal]
 
 `exten => 9100,1,Answer()`\
 `exten => 9100,n,MusicOnHold(30)`
 
-Note: Don't forget to reload the dialplan 
+> Note: Don't forget to reload the dialplan 
 
 `CLI>dialplan reload`
 
 Test by dialing 9100
 
-2. Blind Call Transfer 
+2 - Blind Call Transfer 
 
 We will test only the transfer executed by Asterisk. If you have phones supporting transfers by using SIP refer (usually paid phones and softphones), please check the instructions of your phone. 
 
@@ -21,7 +23,7 @@ Change the value of the parameter _featuredigittimeout_ in the file _/etc/asteri
 
 To test the blind transfer, dial from one softphone to the other, now in the destination type #. You will hear the world "transfer". The dial an external number such as 913052345678 and again #. 
 
-3. Consultative Call Transfer (Attended Transfer)
+3 - Consultative Call Transfer (Attended Transfer)
 
 In the features.conf remove the remark from the atxfer and change accordingly
 
@@ -32,27 +34,41 @@ In the features.conf remove the remark from the atxfer and change accordingly
 
 Dial from phone A to B, press *2 to transfer to the destination number (Use 9130523456789). After the second call is answered, hangup the phone.  
 
-4. Call Parking
+4 - Call Parking
 
-Prepare o seu plano de discagem para o estacionamento de chamadas:
-extensions.conf
-include => parkedcalls
-OBS.: não se esqueça de digitar dialplan reload na console do Asterisk para ativar as alterações realizadas.
-Para testar o estacionamento de chamadas: disque do ramal do softfone para um dos aparelhos do ATA
-No telefone ATA transfira a ligação para o número 700. O sistema vai lhe informar o número da sala onde a ligação foi estacionada. Desligue o telefone.
-Do outro aparelho ligado ao ATA disque para o número da sala informado no item anterior e veja o que acontece.
+Prepare your dialplan for call parking
 
-5. Call Pickup
-Prepare o Asterisk para a captura de chamadas:
-Edite o arquivo /etc/asterisk/features.conf e remova o “;” (comentário) da linha abaixo:
-;pickupexten = *8
-OBS.: Não esqueça de digitar “features reload” na console do Asterisk para ativar as alterações realizadas.
-CLI> module reload res_features.so
-Prepare seus ramais SIP para a captura de chamadas, Edite o arquivo /etc/asterisk/sip.conf e adicione as linhas abaixo na configuração de todos os usuários:
+in the file /etc/asterisk/extensions.conf in the context [from-internal] add.
+
+`include => parkedcalls`
+
+> Note: Don't forget to reload the dialplan. 
+
+To test, call from one phone to the other, transfer to the 700, record the parked extensions. hangup the phone and call the parked extension a few seconds later, you should get the same call. 
+
+5 - Call Pickup
+
+Prepare Asterisk for call pickup. 
+
+Edit the file /etc/asterisk/features.conf and remove the semicolon (;) from the following line
+
+`;pickupexten = *8`
+
+> Note: Don't forget to issue features reload to reload the features
+
+`> > CLI> module reload res_features.so`
+
+Prepare your extensions for the Call Pickup adding the extensions in callgroups and pickupgroups
+
 callgroup=1
 pickupgroup=1
 directmedia=no
-OBS.: não se esqueça de digitar “sip reload” na console do Asterisk para ativar as alterações realizadas.
-CLI> sip reload
-Peça para alguém dos outros grupos para discar para o seu softfone SIP
-Do IP phone disque *8# e capture a ligação.
+
+Note: Don't forget the SIP reload
+
+`CLI> sip reload`
+
+Call from the blink phone to the zoiper and capture from xlite
+
+6 - Follow Me
+
