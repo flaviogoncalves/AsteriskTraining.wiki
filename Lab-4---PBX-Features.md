@@ -21,10 +21,6 @@ Test by dialing 8100
 
 We will test only the transfer executed by Asterisk. If you have phones supporting transfers by using SIP refer (usually paid phones and softphones), please check the instructions of your phone. 
 
-Change the value of the parameter _featuredigittimeout_ in the file _/etc/asterisk/features.conf_ this variable controls the time between digits. The standard value is 500ms, change it to 2000ms. 
-
-> Note: Use _module reload features_ to reload the features.conf
-
 To test the blind transfer, dial from one softphone to the other, now in the destination type #. You will hear the world "transfer". The dial an external number such as 913052345678 and again #. 
 
 3 - Consultative Call Transfer (Attended Transfer)
