@@ -103,4 +103,4 @@ Then edit the file /etc/asterisk/extensions.conf and add the bold line in the MA
 To test:\
 1 - From 6002(Blink) call 6001 and reject the call on 6001, the call should be sent to 6000\
 2 - From 6001(Xlite) call 6002 and reject the call. As 6002 does not have a followme ID, the command will be ignored and the call will be diverted to the voicemail\
-3 - From 6001(Xlite) call 6000 (Zoiper), the number will be forward to an external destionation  
+3 - From 6001(Xlite) call 6000 (Zoiper), the number will be forward to an external destination  
