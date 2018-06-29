@@ -101,5 +101,5 @@ Then edit the file /etc/asterisk/extensions.conf and add the bold line in the MA
 `exten=>s,n(CONGESTION),hangup`
 
 To test:
-1 - call 6001 and reject the call on 6001, the call should be sent to 6000
+1 - call 6001 and reject the call on 6001, the call should be sent to 6000\
 2 - Call 6002 and reject the call. As 6002 does not have a followme ID, the command will be ignored and the call will be diverted to the voicemail
