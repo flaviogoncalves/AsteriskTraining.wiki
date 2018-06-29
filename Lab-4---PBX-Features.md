@@ -74,3 +74,32 @@ Call from the blink phone to the zoiper and capture from xlite
 
 6 - Follow Me
 
+To test follow me, you will have to change two files, followme.conf and extensions.conf
+
+Edit the file /etc/asterisk/followme.conf and add these lines to the end of the file
+
+`[6001]`\
+`context=from-internal`\
+`number=6000`\
+`[6000]`\
+`context=from-internal`\
+`number=9130523456789`
+
+Then edit the file /etc/asterisk/extensions.conf and add the bold line in the MACRO. 
+
+[macro-stdexten]
+exten=>s,1,Dial(${ARG1},20,tT)
+**exten=>s,n,FollowMe(${MACRO_EXTEN)**
+exten=>s,n,Goto(${DIALSTATUS})
+exten=>s,n,hangup()
+exten=>s,n(BUSY),voicemail(${MACRO_EXTEN},b)
+exten=>s,n,hangup()
+exten=>s,n(NOANSWER),voicemail(${MACRO_EXTEN},u)
+exten=>s,n,hangup()
+exten=>s,n(CANCEL),hangup
+exten=>s,n(CHANUNAVAIL),hangup
+exten=>s,n(CONGESTION),hangup
+
+To test:
+1 - call 6001 and reject the call on 6001, the call should be sent to 6000
+2 - Call 6002 and reject the call. As 6002 does not have a followme ID, the command will be ignored and the call will be diverted to the voicemail
