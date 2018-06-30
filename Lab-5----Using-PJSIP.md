@@ -73,6 +73,17 @@ Step 3 - Configure the new pjsip.conf
 
 Step 7 - Change the naming of the SIP channels in extensions.conf
 
+`exten=>6000,1,macro(stdexten,PJSIP/zoiper)`\
+`exten=>6001,1,macro(stdexten,PJSIP/xlite)`\
+`exten=>6002,1,macro(stdexten,PJSIP/blink)`\
+`exten=>6003,1,macro(stdexten,PJSIP/bria)`
+
+`exten=>1,1,dial(SIP/zoiper)`\
+`exten=>2,1,dial(SIP/xlite)`\
+`exten=>3,1,dial(SIP/bria)`\
+`exten=>6000,1,Dial(SIP/zoiper)`\
+`exten=>6001,1,Dial(SIP/xlite)`
+
 Step 8 - Test calls between extensions
 
 Step 9 - Create the registration object
