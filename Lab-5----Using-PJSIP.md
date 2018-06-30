@@ -84,7 +84,7 @@ Step 7 - Change the naming of the SIP channels in extensions.conf
 `exten=>6000,1,Dial(SIP/zoiper)`\
 `exten=>6001,1,Dial(SIP/xlite)`
 
-Step 8 - Test calls between extensions
+Step 8 - Test calls between extensions, please reload all phones. Pay attention to disable stun on all phones
 
 Step 9 - Create the registration object
 
