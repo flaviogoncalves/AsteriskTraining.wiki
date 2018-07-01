@@ -73,30 +73,69 @@ Step 3 - Configure the new pjsip.conf
 
 Step 7 - Change the naming of the SIP channels in extensions.conf
 
+`[globals]`\
+`OPERATOR=PJSIP/xlite`
+
 `exten=>6000,1,macro(stdexten,PJSIP/zoiper)`\
 `exten=>6001,1,macro(stdexten,PJSIP/xlite)`\
 `exten=>6002,1,macro(stdexten,PJSIP/blink)`\
 `exten=>6003,1,macro(stdexten,PJSIP/bria)`
 
-`exten=>1,1,dial(SIP/zoiper)`\
-`exten=>2,1,dial(SIP/xlite)`\
-`exten=>3,1,dial(SIP/bria)`\
-`exten=>6000,1,Dial(SIP/zoiper)`\
-`exten=>6001,1,Dial(SIP/xlite)`
+`exten=>1,1,dial(PJSIP/zoiper)`\
+`exten=>2,1,dial(PJSIP/xlite)`\
+`exten=>3,1,dial(PJSIP/bria)`\
+`exten=>6000,1,Dial(PJSIP/zoiper)`\
+`exten=>6001,1,Dial(PJSIP/xlite)`
 
 Step 8 - Test calls between extensions, please reload all phones. Pay attention to disable stun on all phones
 
-Step 9 - Create the registration object
+> Note: Some times, only one softphone get access to the multimedia, so try from all the phones, sometimes only one of them will get audio. 
+
+Step 9 - Create the siptrunk
 
 Edit the file /etc/asterisk/pjsip.conf
 
+`[siptrunk]`\
+`type=endpoint`\
+`transport=transport-udp-main`\
+`context=from-siptrunk`\
+`direct_media=no`\
+`disallow=all`\
+`allow=ulaw`\
+`outbound_auth=siptrunk`\
+`aors=siptrunk`
+
+`[siptrunk]`\
+`type=aor`\
+`contact=sip:sip.api4com.com:5600`
+
+`[siptrunk]`\
+`type=auth`\
+`auth_type=userpass`\
+`username=1020`\
+`password=supersecret`
+
+`[siptrunk]`\
+`type=registration`\
+`outbound_auth=siptrunk`\
+`server_uri=sip:sip.api4com.com:5600`\
+`client_uri=sip:1020@sip.api4com.com`\
+`contact_user=9999`
+
+`[siptrunk]`\
+`type=identify`\
+`endpoint=siptrunk`\
+`match=sip.api4com.com`
+
+Step 10 - Change the naming of the SIP channels in extensions.conf
+
 exten=>_9.,1,dial(PJSIP/${EXTEN:1}@siptrunk,20)
-
-Step 10 - Create the SIP trunk
-
-Step 11 - Change the naming of the SIP channels in extensions.conf
 
 Step 12 - Test the outgoing calls
 
+Dial 9130523456789
+
 Step 13 - Test the incoming calls
+
+Go to the page sip.api4com.com and use the click to call to generate a call to your registered account (in the lab case 1020). Check if monkeys called your xlite phone as they can't choose an option in your IVR :)
 
