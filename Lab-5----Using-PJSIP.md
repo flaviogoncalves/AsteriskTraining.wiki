@@ -1,5 +1,7 @@
 Lab 5 - SIP using the new channel driver PJSIP. 
 
+> Note: When testing this lab I saw sometimes XLITE loosing the registration. So check if phones registration is ok before inbound tests using **pjsip show aors**
+
 Step 1 - Disable chan_sip and load chan_pjsip
 
 Edit /etc/asterisk/modules.conf and change the following lines. 
