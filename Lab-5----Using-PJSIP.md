@@ -9,6 +9,10 @@ Edit /etc/asterisk/modules.conf and change the following lines.
 `;noload => chan_pjsip.so`\
 `noload =>chan_sip.so`
 
+Got to the Linux command line and restart Asterisk
+
+#/etc/init.d/asterisk restart
+
 Step 2 - Save the original pjsip.conf
 
 Step 3 - Configure the new pjsip.conf
