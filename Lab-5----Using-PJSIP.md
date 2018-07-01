@@ -88,6 +88,10 @@ Step 8 - Test calls between extensions, please reload all phones. Pay attention 
 
 Step 9 - Create the registration object
 
+Edit the file /etc/asterisk/pjsip.conf
+
+exten=>_9.,1,dial(PJSIP/${EXTEN:1}@siptrunk,20)
+
 Step 10 - Create the SIP trunk
 
 Step 11 - Change the naming of the SIP channels in extensions.conf
