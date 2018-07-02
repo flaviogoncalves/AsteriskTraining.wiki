@@ -124,7 +124,7 @@ Edit the file /etc/asterisk/pjsip.conf
 `[siptrunk]`\
 `type=registration`\
 `outbound_auth=siptrunk`\
-`server_uri=sip:sip.api4com.com:5600`\
+`server_uri=sip:1020@sip.api4com.com:5600`\
 `client_uri=sip:1020@sip.api4com.com`\
 `contact_user=9999`
 
