@@ -8,18 +8,20 @@ Step 1: Install MySQL Server
 
 Step 2: Install MySQL connector for ODBC
  
-`wget https://dev.mysql.com/get/Downloads/Connector-ODBC/8.0/mysql-connector-odbc-8.0.11-linux-ubuntu16.04-x86-32bit.tar.gz`\
+`wget https://dev.mysql.com/get/Downloads/Connector-ODBC/8.0/mysql-connector-odbc-8.0.11-linux-ubuntu16.04-x86-32bit.tar.gz`
+
+
 `tar -xzvf mysql-connector-odbc-8.0.11-linux-ubuntu16.04-x86-32bit.tar.gz`\
 `cd mysql-connector-odbc-8.0.11-linux-ubuntu16.04-x86-32bit`\
-`cp libmyodbc8a.so /usr/lib/i386-linux-gnu/odbc/`\
+`cp libmyodbc8a.so /usr/lib/i386-linux-gnu/odbc/`
 
 Step 3: Edit odbcinst.init and install the drivers
 
-[MySQL]
-Description = ODBC for MySQL
-Driver = /usr/lib/i386-linux-gnu/odbc/libmyodbc8a.so
-Setup = /usr/lib/i386-linux-gnu/odbc/libodbcmyS.so
-FileUsage = 1
+`[MySQL]`\
+`Description = ODBC for MySQL`\
+`Driver = /usr/lib/i386-linux-gnu/odbc/libmyodbc8a.so`\
+`Setup = /usr/lib/i386-linux-gnu/odbc/libodbcmyS.so`\
+`FileUsage = 1`
 
 Step 4: Edit /etc/odbc.ini and create the dsn
 
