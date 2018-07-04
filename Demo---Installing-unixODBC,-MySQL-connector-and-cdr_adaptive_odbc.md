@@ -41,7 +41,18 @@ Step 5: Create the database cdr
 
 use qsasterisk as the password. 
 
-Step 7: Verify in the Asterisk console if you have Adaptive ODBC as an option
+Step 7: Configure res_dbc.conf
+
+Add to the end of the file 
+
+`[astcdr]`\
+`enabled => yes`\
+`dsn => astcdr`\
+`username => root`\
+`password => qsasterisk`\
+`pre-connect => yes`
+
+Step 8: Verify in the Asterisk console if you have Adaptive ODBC as an option
 
 After restarting Asterisk, 
 
@@ -65,10 +76,20 @@ qsasterisk*CLI> cdr show status
     `cdr_manager (suspended)`\
     `**Adaptive ODBC**`
 
-Step 8 - Create the database schema
+Step 9: Verify the ODBC conenction 
+
+`CLI>odbc show all `\
+`ODBC DSN Settings`\
+`-----------------`\
+
+  `Name:   astcdr`\
+  `DSN:    astcdr`\
+    `Number of active connections: 1 (out of 1)`
+
+Step 10 - Create the database schema
 
 root@qsasterisk:/usr/src/asterisk-15.4.1/contrib/realtime/mysql# mysql -u root -p cdr <mysql_cdr.sql
 
-Step 9 - Make some calls and check if the database is filled. 
+Step 11 - Make some calls and check if the database is filled. 
 
 `mysql -u root -p cdr`
