@@ -35,6 +35,7 @@ We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the dig
 `[aasiptrunk]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu1)`\
+`exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,set(TIMEOUT(response)=10`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>6000,1,Dial(SIP/zoiper)`\
