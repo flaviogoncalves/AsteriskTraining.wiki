@@ -2,9 +2,9 @@ Implementing authorization for calls using included contexts
 
 Step 1: Go to the file pjsip.conf and at the endpoint configure the following contexts
 
-xlite -> from-internal
-zoiper -> local
-blink -> ld
+xlite -> from-internal\
+zoiper -> to-local\
+blink -> to-ld
 
 Step 2: Remove the line below from the context [from-internal]
 
