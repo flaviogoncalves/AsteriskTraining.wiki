@@ -26,10 +26,10 @@ Step 3: Edit the extensions.conf file and add the following lines
 
 Step 4 - Now test the solution trying to make long distance call from xlite.
 
-Dial 9130523456789
+Dial 913052345678
 
 Step 5 - Try the same call from blink 
 
-Dial 9130523456789
+Dial 913052345678
 
 > Please observe the log in the console. 
