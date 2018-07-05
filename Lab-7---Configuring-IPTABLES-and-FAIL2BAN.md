@@ -46,7 +46,7 @@ Step 7 - Save the rules and restart iptables
 `sudo iptables-save >/etc/iptables/rules.v4`
 `sudo /etc/init.d/netfilter-persistent restart
 
-# Part II
+# Part II - Installing Fail2Ban
 
 Step 1 - Installing Fail2Ban
 
