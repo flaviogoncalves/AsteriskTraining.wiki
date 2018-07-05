@@ -1,5 +1,7 @@
 In this lab we will configure iptables and fail2ban. The objective is to implement the recommended basic security for Asterisk block all traffic except:
 
+# Part I - Configure IPTABLEs as a firewall for Asterisk
+
 1 - SSH traffic from an internal network or single host
 2 - SIP traffic in UDP and TCP the ports 5060 and 5080
 3 - RTP traffic in the UDP range 10000 to 20000. 
@@ -12,16 +14,16 @@ Step 1 - Install the package net-persistent.
 
 Step 2 - Allow all traffic from the loopback
 
-`sudo iptables -A INPUT -i lo -j ACCEPT`\
-`sudo iptables -A OUTPUT -o lo -j ACCEPT`
+`sudo iptables -I INPUT -i lo -j ACCEPT`\
+`sudo iptables -I OUTPUT -o lo -j ACCEPT`
 
 Step 3 - Allow established connections
 
-`sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT`
+`sudo iptables -I INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT`
 
 Step 4 - Allow SSH traffic from the network 192.168.0.0
 
-`sudo iptables -A INPUT -p tcp -s 192.168.0.0/16 --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT`
+`sudo iptables -I INPUT -p tcp -s 192.168.0.0/16 --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT`
 
 Step 5 - Insert the Asterisk rules
 
@@ -39,15 +41,20 @@ Step 6 - The last rule has to be a drop
 
 > Note: Take care when maintaining new rules, you have to add rules before the DROP. Use PREPEND for new rules -I
 
-Step 7 - Installing Fail2Ban
+Step 7 - Save the rules and restart iptables
 
-sudo apt-get install fail2ban
+`sudo iptables-save >/etc/iptables/rules.v4`
+`sudo /etc/init.d/netfilter-persistent restart
+
+# Part II
+
+Step 1 - Installing Fail2Ban
+
+`sudo apt-get install fail2ban`
 
 Step 8 - Activate fail2ban for Asterisk and SSH
 
-sudo vi /etc/fail2ban/jails.local
-
-Enable Asterisk and SSH
+`sudo vi /etc/fail2ban/jails.local`
 
 Step 9 - Verify
 
@@ -57,7 +64,6 @@ Using iptables -L, check if the zoiper address was included as a blocked address
 
 Step 10 - Remove the address from the ban. 
 
-fail2ban-client...
-
+`sudo fail2ban-client set jail unbanip 192.168.0.5`
 
 
