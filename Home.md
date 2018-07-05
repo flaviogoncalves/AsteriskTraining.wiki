@@ -7,5 +7,7 @@ Welcome to the AsteriskTraining wiki!
 [Lab 4 - PBX Features](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-4---PBX-Features)\
 [Lab 5 - Configuring PJSIP](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-5----Using-PJSIP)\
 [Lab 6 - Advanced Topics in the Dialplan](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-6---Advanced-Topics-in-the-Dialplan)\
-[Demo CDRs in MySQL](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Demo---Installing-unixODBC,-MySQL-connector-and-cdr_adaptive_odbc)
+[Lab 7 - IPTABLES and FAIL2BAN](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-7---Configuring-IPTABLES-and-FAIL2BAN)\
+[Demo CDRs in MySQL](https://github.com/flaviogoncalves/AsteriskT
+raining/wiki/Demo---Installing-unixODBC,-MySQL-connector-and-cdr_adaptive_odbc)
 
