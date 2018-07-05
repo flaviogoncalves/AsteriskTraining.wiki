@@ -52,18 +52,33 @@ Step 1 - Installing Fail2Ban
 
 `sudo apt-get install fail2ban`
 
-Step 8 - Activate fail2ban for Asterisk and SSH
+Step 2 - Activate fail2ban for Asterisk and SSH
 
-`sudo vi /etc/fail2ban/jails.local`
+`sudo vi /etc/fail2ban/jails.d/defaults-debian.conf`
 
-Step 9 - Verify
+Add the following lines to activate fail2ban for ssh and asterisk
+
+`[sshd]`\
+`enabled = true`\
+
+`[asterisk]`\
+`enabled=true`\
+
+Step 3 - Restart fail2ban 
+
+/etc/init.d/fail2ban restart
+
+Step 4 - Verify
 
 Change the secret from Zoiper an try to re-register 10 times
 
 Using iptables -L, check if the zoiper address was included as a blocked address. 
 
-Step 10 - Remove the address from the ban. 
+Step 5 - Remove the address from the ban. 
 
-`sudo fail2ban-client set jail unbanip 192.168.0.5`
+`sudo fail2ban-client set asterisk unbanip 192.168.0.5`
+
+Note: In the command replace 192.168.0.5 by the ip address of your phone
+
 
 
