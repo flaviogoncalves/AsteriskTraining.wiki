@@ -1,0 +1,63 @@
+In this lab we will configure iptables and fail2ban. The objective is to implement the recommended basic security for Asterisk block all traffic except:
+
+1 - SSH traffic from an internal network or single host
+2 - SIP traffic in UDP and TCP the ports 5060 and 5080
+3 - RTP traffic in the UDP range 10000 to 20000. 
+
+Make sure you have console access to the server, you don't want to block yourself out of the system. Be careful.
+
+Step 1 - Install the package net-persistent. 
+
+sudo apt-get install iptables-persistent
+
+Step 2 - Allow all traffic from the loopback
+
+sudo iptables -A INPUT -i lo -j ACCEPT
+sudo iptables -A OUTPUT -o lo -j ACCEPT
+
+Step 3 - Allow established connections
+
+sudo iptables -A INPUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+
+Step 4 - Allow SSH traffic from the network 192.168.0.0
+
+sudo iptables -A INPUT -p tcp -s 192.168.0.0/16 --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+
+Step 5 - Insert the Asterisk rules
+
+sudo iptables -I INPUT -p udp -m udp --dport 5060 -j ACCEPT
+sudo iptables -I INPUT -p udp -m udp --dport 5080 -j ACCEPT
+sudo iptables -I INPUT -p udp -m udp --dport 10000:20000 -j ACCEPT
+
+-I means PREPEND
+
+Step 6 - The last rule has to be a drop
+
+sudo iptables -A INPUT -j DROP
+
+-A means APPEND
+
+Step 7 - Take care when maintaining new rules, you have to add rules before the DROP
+
+Use PREPEND for new rules -I
+
+Step 8 - Installing Fail2Ban
+
+sudo apt-get install fail2ban
+
+Step 9 - Activate fail2ban for Asterisk and SSH
+
+sudo vi /etc/fail2ban/jails.local
+
+Enable Asterisk and SSH
+
+Step 10 - Verify
+
+Change the secret from Zoiper an try to re-register 10 times
+
+Using iptables -F, check if the zoiper address was included as a blocked address. 
+
+
+
+
+
