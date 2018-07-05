@@ -55,7 +55,7 @@ Step 10 - Verify
 
 Change the secret from Zoiper an try to re-register 10 times
 
-Using iptables -F, check if the zoiper address was included as a blocked address. 
+Using iptables -L, check if the zoiper address was included as a blocked address. 
 
 
 
