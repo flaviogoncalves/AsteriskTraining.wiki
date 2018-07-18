@@ -1,4 +1,4 @@
-This labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
+These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
 https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
 
 This is not a lab, you are not required to complete it. This lab requires advanced knowledge in Linux and there are many things that can go wrong. A linux geek will complete it easily. However, It took me almost an hour to execute it for the first time. So unless you have the required knowledge and patience let it as just a demo. If you require CDRs sent to ODBC and this lab don't work for you, hire an Linux expert to execute it. 
