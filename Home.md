@@ -1,6 +1,6 @@
 Welcome to the AsteriskTraining wiki!
 
-This labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
+These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
 https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
 
 [Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Installation)\
