@@ -1,3 +1,6 @@
+These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
+https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+
 Implementing authorization for calls using included contexts
 
 Step 1: Go to the file pjsip.conf and at the endpoint configure the following contexts
