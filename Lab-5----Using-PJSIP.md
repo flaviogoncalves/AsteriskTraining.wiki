@@ -1,3 +1,6 @@
+These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
+https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+
 Lab 5 - SIP using the new channel driver PJSIP. 
 
 > Note: When testing this lab I saw sometimes XLITE loosing the registration. So check if phones registration is ok before inbound tests using **pjsip show aors**
