@@ -1,3 +1,7 @@
+These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
+https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+
+
 In this lab we will configure iptables and fail2ban. The objective is to implement the recommended basic security for Asterisk block all traffic except:
 
 # Part I - Configure IPTABLEs as a firewall for Asterisk
