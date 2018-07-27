@@ -1,23 +1,18 @@
-This labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
-https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+Configuração de extensões e troncos SIP
 
-SIP Extensions and trunks configuration 
-
-> Note: I have made two modifications in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration. 
-
-Step 0: Remove chan_pjsip to avoide conflicts
+Passo  0: Remova o chan_pjsip para evitar conflitos
 
 `cd /etc/asterisk`\
 `vi modules.conf`
 
-Step 1: Move the sample file to sip.conf.default
+Passo  1: Mova o arquivo de exemplo para sip.conf.default
 
 `cd /etc/asterisk `\
 `mv sip.conf sip.conf.default`
 
-Step 2: Configure the general options in the file /etc/asterisk/sip.conf
+Passo 2: Configure as opções gerais no arquivo /etc/asterisk/sip.conf
 
-Use your favorite editor to include the following lines in the beggining of the file
+Use o seu editor favorito para incluir as seguintes linhas no início do arquivo
 
 `[general]`\
 `udpbindaddr = 0.0.0.0:5060`\
@@ -27,7 +22,7 @@ Use your favorite editor to include the following lines in the beggining of the 
 `alwaysauthreject=yes`\
 `allowguest=no`
 
-Step 3: Configure your SIP extensions 
+Passo 3: Configure suas extensãoes SIP
 
 `[zoiper]`\
 `type=friend`\
@@ -45,13 +40,13 @@ Step 3: Configure your SIP extensions
 `directmedia=no`\
 `context=from-internal`
 
-Step 4: Configure your softphones as explained in the corresponding lecture
+Passo 4: Configure os seus softphones como explicado na apresentação correspondente
  
-Step 5: Configure your SIP trunk 
+Passo 5: Configure o seu tronco SIP 
 
-Edit /etc/asterisk/sip.conf using your favorite editor
+Edite /etc/asterisk/sip.conf usando seu editor favorito
 
-At the end of the general section include the following lines.
+No fim da seção general inclua as seguintes linhas.
  
 `[general]`\
 `register=>1010:supersecret@sip.api4com.com:5600/9999`
@@ -67,8 +62,6 @@ At the end of the general section include the following lines.
 `fromdomain=sip.api4com.com`\
 `context=from-siptrunk`
 
-Step 5: Check the creation of the extensions and trunks using 
+Passo 5: Verifique a criação dos troncos e extensões usando
 
-`sip reload`\
-`sip show peers`\
 `sip show registry`
