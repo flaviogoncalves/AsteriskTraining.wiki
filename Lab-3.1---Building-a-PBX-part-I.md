@@ -1,18 +1,18 @@
 Configuring extensions and sip trunks
 
-Step  0: Remova o chan_pjsip para evitar conflitos
+Step  0: Remove chan_pjsip to avoid conflicts
 
 `cd /etc/asterisk`\
 `vi modules.conf`
 
-Passo  1: Mova o arquivo de exemplo para sip.conf.default
+Step 1: Move the samples file to sip.conf.default
 
 `cd /etc/asterisk `\
 `mv sip.conf sip.conf.default`
 
-Passo 2: Configure as opções gerais no arquivo /etc/asterisk/sip.conf
+Step 2: Configure the general options in the file  /etc/asterisk/sip.conf
 
-Use o seu editor favorito para incluir as seguintes linhas no início do arquivo
+Use your favourite editor to include the following lines in the beggining of the file
 
 `[general]`\
 `udpbindaddr = 0.0.0.0:5060`\
@@ -22,7 +22,7 @@ Use o seu editor favorito para incluir as seguintes linhas no início do arquivo
 `alwaysauthreject=yes`\
 `allowguest=no`
 
-Passo 3: Configure suas extensãoes SIP
+Step 3: Configure your SIP extensions
 
 `[zoiper]`\
 `type=friend`\
@@ -40,13 +40,13 @@ Passo 3: Configure suas extensãoes SIP
 `directmedia=no`\
 `context=from-internal`
 
-Passo 4: Configure os seus softphones como explicado na apresentação correspondente
+Step 4: Confogure your softphones as explained in the corresponding presentation
  
-Passo 5: Configure o seu tronco SIP 
+Step 5: Configure your SIP trunk 
 
-Edite /etc/asterisk/sip.conf usando seu editor favorito
+Edit /etc/asterisk/sip.conf using vi or nano
 
-No fim da seção general inclua as seguintes linhas.
+In the bottom of the general section include the following lines
  
 `[general]`\
 `register=>1010:supersecret@sip.api4com.com:5600/9999`
@@ -62,6 +62,6 @@ No fim da seção general inclua as seguintes linhas.
 `fromdomain=sip.api4com.com`\
 `context=from-siptrunk`
 
-Passo 5: Verifique a criação dos troncos e extensões usando
+Step 5: Verify the creation of extensions and trunks using 
 
 `sip show registry`
