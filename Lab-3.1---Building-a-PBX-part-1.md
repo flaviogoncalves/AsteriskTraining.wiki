@@ -1,6 +1,6 @@
-Configuração de extensões e troncos SIP
+Configuring extensions and sip trunks
 
-Passo  0: Remova o chan_pjsip para evitar conflitos
+Step  0: Remova o chan_pjsip para evitar conflitos
 
 `cd /etc/asterisk`\
 `vi modules.conf`
