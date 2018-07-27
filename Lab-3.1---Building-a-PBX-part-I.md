@@ -1,18 +1,22 @@
-Configuring extensions and sip trunks
+This labs are part of the training Complete Asterisk Training at www.udemy.com
 
-Step  0: Remove chan_pjsip to avoid conflicts
+SIP Extensions and trunks configuration
+
+> Note: I have made two modifications in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration.
+
+Step 0: Remove chan_pjsip to avoide conflicts
 
 `cd /etc/asterisk`\
 `vi modules.conf`
 
-Step 1: Move the samples file to sip.conf.default
+Step 1: Move the sample file to sip.conf.default
 
-`cd /etc/asterisk `\
+`cd /etc/asterisk`\
 `mv sip.conf sip.conf.default`
 
-Step 2: Configure the general options in the file  /etc/asterisk/sip.conf
+Step 2: Configure the general options in the file /etc/asterisk/sip.conf
 
-Use your favourite editor to include the following lines in the beggining of the file
+Use your favorite editor to include the following lines in the beggining of the file
 
 `[general]`\
 `udpbindaddr = 0.0.0.0:5060`\
@@ -40,14 +44,14 @@ Step 3: Configure your SIP extensions
 `directmedia=no`\
 `context=from-internal`
 
-Step 4: Confogure your softphones as explained in the corresponding presentation
- 
-Step 5: Configure your SIP trunk 
+Step 4: Configure your softphones as explained in the corresponding lecture
 
-Edit /etc/asterisk/sip.conf using vi or nano
+Step 5: Configure your SIP trunk
 
-In the bottom of the general section include the following lines
- 
+Edit /etc/asterisk/sip.conf using your favorite editor
+
+At the end of the general section include the following lines.
+
 `[general]`\
 `register=>1010:supersecret@sip.api4com.com:5600/9999`
 
@@ -62,6 +66,8 @@ In the bottom of the general section include the following lines
 `fromdomain=sip.api4com.com`\
 `context=from-siptrunk`
 
-Step 5: Verify the creation of extensions and trunks using 
+Step 5: Check the creation of the extensions and trunks using
 
+`sip reload`\
+`sip show peers`\
 `sip show registry`
