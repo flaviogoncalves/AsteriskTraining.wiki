@@ -17,7 +17,7 @@ After the configuration, type the following command in the Asterisk Console to r
 
 Step 2: Dial between phones
 
-Now test the dialong between 6000 and 6001
+Now test a call between 6000 and 6001
 
 Step 3:  Dialing to the public network
 
@@ -33,7 +33,7 @@ Test the route dialing 9 and any specific number
 
 Step 4: Receiving calls from the operator
 
-Now let's create some new contexts in the dialplan. The context globals should be the first context in the file. There you can create global variables. Then we will create a new context called [from-sip], this context will be used to handle incoming calls. 
+Now let's create some new contexts in the dialplan. The context globals should be the first context in the file. There you can create global variables. Then we will create a new context called [from-siptrunk], this context will be used to handle incoming calls. 
 
 `[globals]`\
 `OPERATOR=SIP/xlite`\
