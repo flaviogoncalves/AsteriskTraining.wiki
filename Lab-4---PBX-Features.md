@@ -56,17 +56,15 @@ Edit the file /etc/asterisk/features.conf and remove the semicolon (;) from the 
 
 `;pickupexten = *8`
 
-> Note: Don't forget to issue features reload to reload the features
-
 > Note: Use _module reload features_ to reload the features.conf
 
-Prepare your extensions for the Call Pickup adding the extensions in callgroups and pickupgroups
+Prepare your extensions adding callgroups and pickupgroups in the sip.conf file
 
 callgroup=1
 pickupgroup=1
 directmedia=no
 
-Note: Don't forget the SIP reload
+>Note: Don't forget the SIP reload
 
 `CLI> sip reload`
 
