@@ -17,9 +17,9 @@ At /etc/asterisk/extensions.conf, in the context [from-internal] include the fol
 
 After editing don't forget to reload the dialplan (CLI>dialplan reload) 
 
-From one of the softphones dial **4menu1** and record the following message "Dial the extension or wait to be attended by an operator". Press # to end the recording and hear what you have recorded. 
+From one of the softphones dial **4menu1** and record the following message "Please, dial the extension number or wait to be attended". Press # at the end to hear what you've just recorded. 
 
-Repeat the process now, for the file menu2 (dial 4menu2) and record the following message "Dial 1 for sales, 2 for tech support and 3 for financial services". Press # to end the recording and hear what you have recorded. 
+Repeat the process now, for the file menu2 (dial 4menu2) and record the following message "Dial 1 for sales, 2 for tech support and 3 for financial services". Press # at the end to hear what you've just recorded. 
 
 Step 2: Configuring an autoattendant
 
@@ -44,7 +44,7 @@ We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the dig
 `exten=>6000,1,Dial(SIP/zoiper)`\
 `exten=>6001,1,Dial(SIP/xlite)`
 
-When ready, dial 8 to hear the recording and choose 6001 to transfer the call to the extension 6001. 
+When ready, dial 8 to testand choose 6001 to transfer the call to the extension 6001. 
 
 Step 3: Configuring an IVR
 
@@ -62,6 +62,8 @@ In this step we will replace the autoattendant by an IVR
 `exten=>3,1,dial(IAX/zoiper2)`\
 `exten=>6000,1,Dial(SIP/zoiper)`\
 `exten=>6001,1,Dial(SIP/xlite)`
+
+When ready, dial 8 to test and choose one of the options. 
 
 Step 4: Voicemail
 
