@@ -12,7 +12,7 @@ Edit /etc/asterisk/modules.conf and change the following lines.
 `;noload => chan_pjsip.so`\
 `noload =>chan_sip.so`
 
-Got to the Linux command line and restart Asterisk
+Go to the Linux command line and restart Asterisk
 
 #/etc/init.d/asterisk restart
 
@@ -140,11 +140,11 @@ Step 10 - Change the naming of the SIP channels in extensions.conf
 
 exten=>_9.,1,dial(PJSIP/${EXTEN:1}@siptrunk,20)
 
-Step 12 - Test the outgoing calls
+Step 11 - Test the outgoing calls
 
 Dial 9130523456789
 
-Step 13 - Test the incoming calls
+Step 12 - Test the incoming calls
 
 Go to the page sip.api4com.com and use the click to call to generate a call to your registered account (in the lab case 1020). Check if monkeys called your xlite phone as they can't choose an option in your IVR :)
 
