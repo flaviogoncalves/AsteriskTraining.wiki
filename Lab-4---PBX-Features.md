@@ -21,7 +21,7 @@ Test by dialing 8100
 
 We will test only the transfer executed by Asterisk. If you have phones supporting transfers by using SIP refer (usually paid phones and softphones), please check the instructions of your phone. 
 
-To test the blind transfer, dial from one softphone to the other, now in the destination type #. You will hear the world "transfer". The dial an external number such as 913052345678 and again #. 
+To test the blind transfer, dial from one softphone to another, now in the destination press the key #. You will hear the world "transfer". Then dial to an external number such as 913052345678 and again press #.  
 
 3 - Consultative Call Transfer (Attended Transfer)
 
