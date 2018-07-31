@@ -53,9 +53,15 @@ In this step we will replace the autoattendant by an IVR
 `[from-siptrunk]`\
 `include=ivrsip`
 
+`[from-internal]`\
+`;Extension to simulate an incoming call`\
+`exten=>8,1,goto(ivrsip,9999,1)`
+
 `[ivrsip]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu2)`\
+`exten=>9999,n,waitexten(10)`\
+`exten=>9999,n,set(TIMEOUT(response)=10`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>1,1,dial(SIP/zoiper)`\
 `exten=>2,1,dial(SIP/xlite)`\
