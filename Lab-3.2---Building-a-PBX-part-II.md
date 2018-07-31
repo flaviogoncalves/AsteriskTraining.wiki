@@ -4,8 +4,12 @@ https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB20
 Configuring a dial plan
 
 Step 1: Configuring the extensions
- 
-Use your favorite editor to edit the file /etc/asterisk/extensions.conf
+
+Move the current file extensions.conf to extensions.conf.sample
+
+`mv extensions.conf extensions.conf.sample`
+
+Use your favorite editor to edit a new file /etc/asterisk/extensions.conf
 
 `[from-internal]`\
 `exten=>6000,1,dial(SIP/zoiper,20)`\
