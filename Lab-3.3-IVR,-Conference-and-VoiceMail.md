@@ -36,7 +36,6 @@ To configure an autoattendant, use the commands below.
 `[aasiptrunk]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu1)`\
-`exten=>9999,n,set(TIMEOUT(response)=10`\
 `exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>6000,1,Dial(SIP/zoiper)`\
@@ -58,7 +57,6 @@ In this step we will replace the autoattendant by an IVR
 `[ivrsip]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu2)`\
-`exten=>9999,n,set(TIMEOUT(response)=10`\
 `exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>1,1,dial(SIP/zoiper)`\
