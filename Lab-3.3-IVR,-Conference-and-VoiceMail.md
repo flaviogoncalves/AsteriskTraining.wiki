@@ -25,8 +25,6 @@ Step 2: Configuring an autoattendant
 
 To configure an autoattendant, use the commands below. 
 
-We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the digits
-
 `[from-internal]`\
 `;Extension to simulate an incoming call`\
 `exten=>8,1,goto(aasiptrunk,9999,1)`
