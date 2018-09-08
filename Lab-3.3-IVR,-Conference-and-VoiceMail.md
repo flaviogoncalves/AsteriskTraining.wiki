@@ -38,8 +38,8 @@ We will use the command set(TIMEOUT(response)=10) to wait 10 seconds for the dig
 `[aasiptrunk]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu1)`\
-`exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,set(TIMEOUT(response)=10`\
+`exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>6000,1,Dial(SIP/zoiper)`\
 `exten=>6001,1,Dial(SIP/xlite)`
@@ -60,8 +60,8 @@ In this step we will replace the autoattendant by an IVR
 `[ivrsip]`\
 `exten=>9999,1,answer()`\
 `exten=>9999,n,background(menu2)`\
-`exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,set(TIMEOUT(response)=10`\
+`exten=>9999,n,waitexten(10)`\
 `exten=>9999,n,Dial(${OPERATOR})`\
 `exten=>1,1,dial(SIP/zoiper)`\
 `exten=>2,1,dial(SIP/xlite)`\
