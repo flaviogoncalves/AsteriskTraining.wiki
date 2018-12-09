@@ -30,6 +30,6 @@ A: No, for a low cost training is not viable to expend hours troubleshooting loc
 
 Q: Cannot disable PJSIP\
 A: Edit the file modules.conf\
-`noload = chan_pjsip.so`
+`noload = chan_pjsip.so`\
 `noload = res_pjsip.so`
 On VI to exit the screen, use :wq
