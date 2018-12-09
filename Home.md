@@ -1,6 +1,6 @@
 Welcome to the AsteriskTraining wiki!
 
-Technical Support Policy: This is a low cost training. It is not feasible to expend hours troubleshooting student desktops and their local area networks. These are the suggested labs. They were created, tested and demonstrated to help with your learning. There is a small chance that the labs do not work in your environment, mainly if they are mad with different operating systems and versions. My only guarantee is the labs are free of bugs as demonstrated. If you found a bug, please report and I will fix it ASAP. 
+Technical Support Policy: This is a low cost online training. It is not feasible to expend hours troubleshooting student desktops and their local area networks using remote access. If you need this type of assistance, search for a classroom training. These are the suggested labs. They were created, tested and demonstrated to help with your learning. There is a small chance that the labs do not work in your environment, mainly if they are using different operating systems and versions. My only guarantee is, the labs are free of bugs as demonstrated. If you found a bug, please report and I will fix it ASAP. 
 
 These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
 https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
@@ -14,7 +14,13 @@ You will install softphones on Windows and Asterisk in the VirtualBox using Ubun
 
 You may use a different setup, but at you own risk.
 
+If the labs don't work as expected, check the FAQ below, try to troubleshoot using (core set verbose 15) and (sip set debug on) in the console.
+
 [FAQ](https://github.com/flaviogoncalves/AsteriskTraining/wiki/FAQ) - Please check the FAQ, frequently asked questions before asking for tech support. 
+
+Questions are usually answered in working days! 
+
+Good Luck!
 
 [Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Installation)\
 [Lab 3.1 - Extensions and SIP Trunks](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.1---Building-a-PBX-part-I)\
