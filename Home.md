@@ -3,6 +3,17 @@ Welcome to the AsteriskTraining wiki!
 These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
 https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
 
+This lab requires experience with Linux, VirtualBox and networks, mainly NAT, network address translation. 
+
+Required computer and operating systems:
+
+Windows 10 with at least 2GB of free RAM and 20GBs of hard disk space
+You will install softphones on Windows and Asterisk in the VirtualBox using Ubuntu 16.04
+
+You may use a different setup, but at you own risk.
+
+FAQ - Please check the FAQ, frequently asked questions before asking for tech support
+
 [Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Installation)\
 [Lab 3.1 - Extensions and SIP Trunks](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.1---Building-a-PBX-part-I)\
 [Lab 3.2 - Dialplan](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.2---Building-a-PBX-part-II)\
