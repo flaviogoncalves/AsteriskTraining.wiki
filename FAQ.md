@@ -11,9 +11,10 @@ register=>1040:supersecret@sip.api4com.com:5600/9999
 Q: I have installed Asterisk in the Cloud (Amazon AWS or any other where the server is behind NAT) and I'm having problems. 
 A: This is not a supported configuration, but it can work if you use in sip.conf
 
-externip=_external_ip_of_the_cloud_cerver_
-localnet=_local network_of_your_server_ (172.16.0.0/255.255.0.0)
+externip= _External IP of your local server_ (e.g. 54.232.1.1)
+localnet= _Local Network of Your Server_ (e.g. 172.16.0.0/255.255.0.0)
 
+The best Cloud to run this training is one without NAT such as Digital Ocean. 
 
 Q: I'm receiving messages such as below [Aug 30 15:11:53] NOTICE[1836]: chan_sip.c:28749 handle_request_register: Registration from '"186" <sip:186@54.37.5.203>' failed for '185.53.91.50:5972' - Wrong password
 A: Any Asterisk server connected to the Internet in the port 5060 is a target for SIP scanners. The message above is an external person scanning your extensions to brute force passwords. Use a different port or don't allow external access. 
