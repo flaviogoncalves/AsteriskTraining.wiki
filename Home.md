@@ -12,7 +12,7 @@ You will install softphones on Windows and Asterisk in the VirtualBox using Ubun
 
 You may use a different setup, but at you own risk.
 
-FAQ - Please check the FAQ, frequently asked questions before asking for tech support
+[FAQ](https://github.com/flaviogoncalves/AsteriskTraining/wiki/FAQ) - Please check the FAQ, frequently asked questions before asking for tech support
 
 [Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Installation)\
 [Lab 3.1 - Extensions and SIP Trunks](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.1---Building-a-PBX-part-I)\
