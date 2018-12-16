@@ -20,6 +20,8 @@ If the labs don't work as expected, check the FAQ below, try to troubleshoot usi
 
 Questions are usually answered in working days! 
 
+I'm adding new labs for Asterisk 16, for now, just stick with Asterisk 15. Some labs using MACRO will not work on Asterisk 16. They will be changed some time in 2019. 
+
 Good Luck!
 
 [Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Installation)\
