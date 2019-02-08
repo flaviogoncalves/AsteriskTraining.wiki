@@ -81,21 +81,22 @@ To configure a voicemail we have to follow two steps. The first is to configure 
 
 extensions.conf
 
-`[macro-stdexten]`\
-`exten=>s,1,Dial(${ARG1},20,t)`\
+`[stdexten]`\
+`exten=>s,1,Dial(${ARG1},20,tT)`\
 `exten=>s,n,Goto(${DIALSTATUS})`\
 `exten=>s,n,hangup()`\
-`exten=>s,n(BUSY),voicemail(${MACRO_EXTEN},b)`\
+`exten=>s,n(BUSY),voicemail(${ARG2},b)`\
 `exten=>s,n,hangup()`\
-`exten=>s,n(NOANSWER),voicemail(${MACRO_EXTEN},u)`\
+`exten=>s,n(NOANSWER),voicemail(${ARG2},u)`\
 `exten=>s,n,hangup()`\
 `exten=>s,n(CANCEL),hangup`\
 `exten=>s,n(CHANUNAVAIL),hangup`\
 `exten=>s,n(CONGESTION),hangup`
 
+
 `[from-internal]`\
-`exten=>6000,1,Macro(stdexten,SIP/zoiper)`\
-`exten=>6001,1,Macro(stdexten,SIP/xlite)`\
+`exten=>6000,1,Gosub(stdexten,s,1(SIP/Zoiper,${EXTEN}))`\
+`exten=>6000,1,Gosub(stdexten,s,1(SIP/xlite,${EXTEN}))`\
 `exten=8,1,voicemailmain()`
 
 Reload the dialplan (CLI>dialplan reload) and dial 8 to test the voicemail menu. 
