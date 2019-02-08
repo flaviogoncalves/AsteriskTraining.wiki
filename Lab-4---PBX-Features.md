@@ -85,18 +85,19 @@ Edit the file /etc/asterisk/followme.conf and add these lines to the end of the 
 
 Then edit the file /etc/asterisk/extensions.conf and add the bold line in the MACRO. 
 
-`[macro-stdexten]`\
+`[stdexten]`\
 `exten=>s,1,Dial(${ARG1},20,tT)`\
 **`exten=>s,n,FollowMe(${MACRO_EXTEN)`**\
 `exten=>s,n,Goto(${DIALSTATUS})`\
 `exten=>s,n,hangup()`\
-`exten=>s,n(BUSY),voicemail(${MACRO_EXTEN},b)`\
+`exten=>s,n(BUSY),voicemail(${ARG2},b)`\
 `exten=>s,n,hangup()`\
-`exten=>s,n(NOANSWER),voicemail(${MACRO_EXTEN},u)`\
+`exten=>s,n(NOANSWER),voicemail(${ARG2},u)`\
 `exten=>s,n,hangup()`\
 `exten=>s,n(CANCEL),hangup`\
 `exten=>s,n(CHANUNAVAIL),hangup`\
 `exten=>s,n(CONGESTION),hangup`
+
 
 To test:\
 1 - From 6002(Blink) call 6001 and reject the call on 6001, the call should be sent to 6000\
