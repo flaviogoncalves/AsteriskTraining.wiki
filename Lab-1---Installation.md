@@ -1,5 +1,11 @@
-These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
-https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+These labs are part of the training Complete Asterisk Training at www.udemy.com, 
+
+Online Trainings
+Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
+
+Books
+Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb/
+Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
 
 Downloading and Installing Asterisk (You can check the process in the corresponding lecture) 
