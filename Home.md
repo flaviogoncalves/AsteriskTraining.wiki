@@ -2,8 +2,13 @@ Welcome to the AsteriskTraining wiki!
 
 Technical Support Policy: This is a low cost online training. It is not feasible to expend hours troubleshooting student desktops and their local area networks using remote access. If you need this type of assistance, search for a classroom training. These are the suggested labs. They were created, tested and demonstrated to help with your learning. There is a small chance for labs to not not work in your environment, mainly if you are using different operating systems and versions. My only guarantee is, the labs are free of bugs as demonstrated. If you found a bug in the instructions, please report and I will fix it ASAP. Tech support is restricted to the scope of labs, and will also be restricted to answer questions posted on Udemy. 
 
-These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
-https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+These labs are part of the training Complete Asterisk Training at www.udemy.com
+
+Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
+
+Books
+Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb/
+Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
 This lab requires experience with Linux, VirtualBox and networks. 
 
@@ -36,15 +41,15 @@ Good Luck!
 
 Other Training and Ebooks 
 
-Online Trainings
-Complete Asterisk Training Coupon http://bit.ly/2E6U7fP
-Understanding and Troubleshooting SIP http://bit.ly/2WZKkzy
-VoIP Design Training Coupon http://bit.ly/2tlLFmG
-VoIP Hacking Training Coupon http://bit.ly/2GL5MCT
+Online Trainings/
+Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
+Understanding and Troubleshooting SIP http://bit.ly/2WZKkzy/
+VoIP Design Training Coupon http://bit.ly/2tlLFmG/
+VoIP Hacking Training Coupon http://bit.ly/2GL5MCT/
 Quick Start to OpenSIPS Coupon http://bit.ly/2Bt72XJ
 
 Books
-Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb
+Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb/
 Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
 
