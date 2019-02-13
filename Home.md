@@ -4,9 +4,10 @@ Technical Support Policy: This is a low cost online training. It is not feasible
 
 These labs are part of the training Complete Asterisk Training at www.udemy.com
 
-Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
+Training/
+Complete Asterisk Training Coupon http://bit.ly/2E6U7fP
 
-Books
+Books/
 Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb/
 Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
