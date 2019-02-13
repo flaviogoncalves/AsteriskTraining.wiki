@@ -1,6 +1,11 @@
-These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our discounted coupon
+These labs are part of the training Complete Asterisk Training at www.udemy.com, 
 
-Downloading and Installing Asterisk (You can check the process in the corresponding lecture)
+Online Trainings
+Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
+
+Books
+Complete Asterisk Training Paperback and Kindle Book https://amzn.to/2tm7TFb/
+Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
 In this Lab we will learn how to install Asterisk step by step
 
