@@ -9,7 +9,7 @@ Complete Asterisk Training eBook PDF http://bit.ly/2UUebHG
 
 In this Lab we will learn how to install Asterisk step by step
 
-#Instructions 
+#Instructions# 
 
 Step 1: Install Ubuntu 16.04 Server in a virtual machine (you may use 32 or 64bits), for the examples I have used the 32 bit version. We have used Virtual Box for this training.
 
