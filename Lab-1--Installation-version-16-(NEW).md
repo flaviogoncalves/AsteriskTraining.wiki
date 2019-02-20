@@ -11,9 +11,9 @@ In this Lab we will learn how to install Asterisk step by step
 
 # Instructions
 
-Step 1: Install Ubuntu 16.04 Server in a virtual machine (you may use 32 or 64bits), for the examples I have used the 32 bit version. We have used Virtual Box for this training.
+Step 1: Install Ubuntu 18.04 Server in a virtual machine (you may use 32 or 64bits), for the examples I have used the 32 bit version. We have used Virtual Box for this training.
 
-you may download the image from http://releases.ubuntu.com/16.04
+you may download the image from http://releases.ubuntu.com/18.04
 
 The Linux installation is out of the scope of this training. Linux basic knowledge is prerequisite for this training.
 
