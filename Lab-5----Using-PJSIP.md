@@ -116,7 +116,7 @@ Edit the file /etc/asterisk/pjsip.conf
 
 `[siptrunk]`\
 `type=aor`\
-`contact=sip:sip.api4com.com:5600`
+`contact=sip:sip.flagonc.com:5600`
 
 `[siptrunk]`\
 `type=auth`\
@@ -127,14 +127,14 @@ Edit the file /etc/asterisk/pjsip.conf
 `[siptrunk]`\
 `type=registration`\
 `outbound_auth=siptrunk`\
-`server_uri=sip:1020@sip.api4com.com:5600`\
-`client_uri=sip:1020@sip.api4com.com`\
+`server_uri=sip:1020@sip.flagonc.com:5600`\
+`client_uri=sip:1020@sip.flagonc.com`\
 `contact_user=9999`
 
 `[siptrunk]`\
 `type=identify`\
 `endpoint=siptrunk`\
-`match=sip.api4com.com`
+`match=sip.flagonc.com`
 
 Step 10 - Change the naming of the SIP channels in extensions.conf
 
@@ -146,5 +146,5 @@ Dial 9130523456789
 
 Step 12 - Test the incoming calls
 
-Go to the page sip.api4com.com and use the click to call to generate a call to your registered account (in the lab case 1020). Check if monkeys called your xlite phone as they can't choose an option in your IVR :)
+Go to the page sip.flagonc.com and use the click to call to generate a call to your registered account (in the lab case 1020). Check if monkeys called your xlite phone as they can't choose an option in your IVR :)
 
