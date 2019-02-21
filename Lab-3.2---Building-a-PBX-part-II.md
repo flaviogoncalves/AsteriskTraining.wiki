@@ -48,7 +48,7 @@ Step 4 - Testing incoming calls
  
 To test incoming calls is a little harder. We will need to simulate an incoming call. I have in my server a click to call application. To generate an incoming call, go to:
 
-http://sip.api4com.com
+http://sip.flagonc.com
 
 Generate an incoming call from the page, it should ring your SIP phone. 
 
