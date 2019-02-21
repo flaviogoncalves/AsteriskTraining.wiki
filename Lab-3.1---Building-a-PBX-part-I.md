@@ -53,7 +53,7 @@ Edit /etc/asterisk/sip.conf using your favorite editor
 At the end of the general section include the following lines.
 
 `[general]`\
-`register=>1010:supersecret@sip.api4com.com:5600/9999`
+`register=>1010:supersecret@sip.flagonc.com:5600/9999`
 
 `[siptrunk]`\
 `type=peer`\
@@ -61,9 +61,9 @@ At the end of the general section include the following lines.
 `remotesecret=supersecret`\
 `port=5600`\
 `insecure=invite`\
-`host=sip.api4com.com`\
+`host=sip.flagonc.com`\
 `fromuser=1010`\
-`fromdomain=sip.api4com.com`\
+`fromdomain=sip.flagonc.com`\
 `context=from-siptrunk`
 
 Step 5: Check the creation of the extensions and trunks using
