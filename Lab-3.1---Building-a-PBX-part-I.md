@@ -76,9 +76,9 @@ Step 6: Troubleshooting (if things don't work)
 
 If you can't receive a call. 
 
-0 - Check if you have mistakenly used 5060 instead of 5600
-1 - Check if you are registered using (sip show registry)
-2 - Try a different trunk username (1011 to 1040) pick one
-3 - Check if you have connectivity, ping sip.flagonc.com from the command line
-4 - Enable verbose 15 and check the logs in the console (core set verbose 15)
+0 - Check if you have mistakenly used 5060 instead of 5600\
+1 - Check if you are registered using (sip show registry)\
+2 - Try a different trunk username (1011 to 1040) pick one\
+3 - Check if you have connectivity, ping sip.flagonc.com from the command line\
+4 - Enable verbose 15 and check the logs in the console (core set verbose 15)\
 5 - Enable SIP debuging (sip set debug on) and check if the call is arriving at your server. 
