@@ -4,7 +4,7 @@ SIP Extensions and trunks configuration
 
 > Note: I have made two modifications in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration.
 
-Step 0: Remove chan_pjsip to avoide conflicts
+Step 0: Remove chan_pjsip to avoid conflicts
 
 `cd /etc/asterisk`\
 `vi modules.conf`
@@ -50,7 +50,7 @@ Step 5: Configure your SIP trunk
 
 Edit /etc/asterisk/sip.conf using your favorite editor
 
-At the end of the general section include the following lines.
+At the end of the general section include the following lines. Please use a different user as the trunk username than 1010, many people can be using the same trunk number. There are trunk usernames from 1010 to 1040 with the same password.
 
 `[general]`\
 `register=>1010:supersecret@sip.flagonc.com:5600/9999`
@@ -71,3 +71,14 @@ Step 5: Check the creation of the extensions and trunks using
 `sip reload`\
 `sip show peers`\
 `sip show registry`
+
+Step 6: Troubleshooting (if things don't work)
+
+If you can't receive a call. 
+
+0 - Check if you have mistakenly used 5060 instead of 5600
+1 - Check if you are registered using (sip show registry)
+2 - Try a different trunk username (1011 to 1040) pick one
+3 - Check if you have connectivity, ping sip.flagonc.com from the command line
+4 - Enable verbose 15 and check the logs in the console (core set verbose 15)
+5 - Enable SIP debuging (sip set debug on) and check if the call is arriving at your server. 
