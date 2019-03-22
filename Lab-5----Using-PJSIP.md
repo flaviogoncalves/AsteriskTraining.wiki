@@ -85,10 +85,10 @@ Step 7 - Change the naming of the SIP channels in extensions.conf
 `[globals]`\
 `OPERATOR=PJSIP/xlite`
 
-`exten=>6000,1,macro(stdexten,PJSIP/zoiper)`\
-`exten=>6001,1,macro(stdexten,PJSIP/xlite)`\
-`exten=>6002,1,macro(stdexten,PJSIP/blink)`\
-`exten=>6003,1,macro(stdexten,PJSIP/bria)`
+`exten=>6000,1,gosub(PJSIP/zoiper,${EXTEN})`\
+`exten=>6001,1,gosub(PJSIP/xlite,${EXTEN})`\
+`exten=>6002,1,gosub(PJSIP/blink,${EXTEN})`\
+`exten=>6003,1,gosub(PJSIP/bria,${EXTEN})`
 
 `exten=>1,1,dial(PJSIP/zoiper)`\
 `exten=>2,1,dial(PJSIP/xlite)`\
