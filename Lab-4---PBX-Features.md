@@ -87,7 +87,7 @@ Then edit the file /etc/asterisk/extensions.conf and add the bold line in the MA
 
 `[stdexten]`\
 `exten=>s,1,Dial(${ARG1},20,tT)`\
-**`exten=>s,n,FollowMe(${MACRO_EXTEN)`**\
+**`exten=>s,n,FollowMe(${$ARG1}})`**\
 `exten=>s,n,Goto(${DIALSTATUS})`\
 `exten=>s,n,hangup()`\
 `exten=>s,n(BUSY),voicemail(${ARG2},b)`\
