@@ -33,7 +33,7 @@ tar -xzvf asterisk-16-current.tar.gz
 
 Step 4: Compile Asterisk
 
-cd asterisk*
+cd asterisk-16-<complete_with_the_name_of_name_where_asterisk_was_unpacked>
 
 ./configure
 
