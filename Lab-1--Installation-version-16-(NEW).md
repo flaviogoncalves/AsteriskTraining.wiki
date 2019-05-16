@@ -33,6 +33,8 @@ tar -xzvf asterisk-16-current.tar.gz
 
 Step 4: Compile Asterisk
 
+Note: Since Ubuntu 18, it is not possible anymore to use wildcards on the command cd. So you have to pass the complete name of the Asterisk directory in this lab after after decompressing the files using tar. This is a new behavior of the bash shell. Please change the lab below to adapt to the name of the newest version that will change from time to time (ex. asterisk-16.1.0, asterisk-16.1.1, asterisk-16.2.0....)
+
 cd asterisk-16-<complete_with_the_name_of_name_where_asterisk_was_unpacked>
 
 ./configure
