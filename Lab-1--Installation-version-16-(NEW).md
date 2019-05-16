@@ -15,7 +15,7 @@ Step 1: Install Ubuntu 18.04 Server in a virtual machine (you may use 32 or 64bi
 
 you may download the image from http://releases.ubuntu.com/18.04
 
-The Linux installation is out of the scope of this training. Linux basic knowledge is prerequisite for this training.
+The Linux installation is out of the scope of this training. Linux basic knowledge is prerequisite.
 
 Step 2: Install the dependencies
 
