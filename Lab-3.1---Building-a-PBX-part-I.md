@@ -81,4 +81,14 @@ If you can't receive a call.
 2 - Try a different trunk username (1011 to 1040) pick one\
 3 - Check if you have connectivity, ping sip.flagonc.com from the command line\
 4 - Enable verbose 15 and check the logs in the console (core set verbose 15)\
-5 - Enable SIP debuging (sip set debug on) and check if the call is arriving at your server. 
+5 - Enable SIP debuging (sip set debug on) and check if the call is arriving at your server.
+
+If you are behind NAT and your calls are mute. 
+
+1 - Discover your external address (Simply google "whats my ip")\
+2  - Add the following lines to your sip.conf in the [general] section. In the exteraddr add the external address discovered in "whatsmyip".
+
+`localnet=192.168.0.0/24`\
+`localnet=172.16.0.0/12`\
+`localnet=10.0.0.0/8`\
+`externaddr=<your_external_address_discovered_in_whatsmyip>`\ 
