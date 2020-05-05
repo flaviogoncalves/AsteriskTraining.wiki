@@ -95,10 +95,10 @@ root@qsasterisk:/usr/src/asterisk-15.4.1/contrib/realtime/mysql# mysql -u root -
 
 Step 11 - Check if cdr_adaptive_odbc.conf is like below
 
-`[cdr]
-connection=astcdr
-table=cdr
-;alias start => calldate`
+`[cdr]`
+`connection=astcdr`
+`table=cdr`
+`;alias start => calldate`
 
 Step 12 - Make some calls and check if the database is filled. 
 
