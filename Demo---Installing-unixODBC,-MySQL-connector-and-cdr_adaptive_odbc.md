@@ -93,6 +93,13 @@ Step 10 - Create the database schema
 
 root@qsasterisk:/usr/src/asterisk-15.4.1/contrib/realtime/mysql# mysql -u root -p cdr <mysql_cdr.sql
 
-Step 11 - Make some calls and check if the database is filled. 
+Step 11 - Check if cdr_adaptive_odbc.conf is like below
+
+`[cdr]
+connection=astcdr
+table=cdr
+;alias start => calldate`
+
+Step 12 - Make some calls and check if the database is filled. 
 
 `mysql -u root -p cdr`
