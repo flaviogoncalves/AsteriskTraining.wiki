@@ -31,7 +31,7 @@ Step 4: Compile Asterisk
 **Note:** Since Ubuntu 18, it is not possible anymore to use wildcards on the command cd. So you have to pass the complete name of the Asterisk directory in this lab after decompressing the files using tar. This is a new behavior of the bash shell. Please change the lab below according to the name of the directory decompressed. It will change when the Asterisk project releases a new version (ex. asterisk-16.1.0, asterisk-16.1.1, asterisk-16.2.0....)
 
 `cd asterisk-18-<complete_with_the_name_where_asterisk_was_decompressed>`\
-`./configure`\
+`./configure --with-jansson-bundled`\
 `make && make install && make config && make samples`
 
 Step 5: Test if Asterisk is running
