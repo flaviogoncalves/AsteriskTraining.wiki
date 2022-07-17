@@ -52,4 +52,7 @@ http://sip.flagonc.com
 
 Generate an incoming call from the page, it should ring your SIP phone. 
 
-Include your name and the extension you have registered (e.g Flavio 1010)
+Include your name and the extension you have registered in the SIP provider definied in the Lab 3.1 (e.g Flavio 1010)
+
+![image](https://user-images.githubusercontent.com/4958202/179411553-93d44f20-b1e0-46e3-bf8b-d4cf8ba2f840.png)
+
