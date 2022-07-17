@@ -12,8 +12,8 @@ Move the current file extensions.conf to extensions.conf.sample
 Use your favorite editor to edit a new file /etc/asterisk/extensions.conf
 
 `[from-internal]`\
-`exten=>6000,1,dial(SIP/zoiper,20)`\
-`exten=>6001,1,dial(SIP/xlite,20)`
+`exten=>6000,1,dial(SIP/phone1,20)`\
+`exten=>6001,1,dial(SIP/phone2,20)`
 
 After the configuration, type the following command in the Asterisk Console to reload the dialplan
 
@@ -40,7 +40,7 @@ Step 4: Receiving calls from the operator
 Now let's create some new contexts in the dialplan. The context globals should be the first context in the file. There you can create global variables. Then we will create a new context called [from-siptrunk], this context will be used to handle incoming calls. 
 
 `[globals]`\
-`OPERATOR=SIP/xlite`\
+`OPERATOR=SIP/phone1`\
 `[from-siptrunk]`\
 `exten=9999,1,dial(${OPERATOR},20)`
 
