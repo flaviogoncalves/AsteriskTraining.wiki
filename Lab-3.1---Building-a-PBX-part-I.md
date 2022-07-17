@@ -6,8 +6,16 @@ SIP Extensions and trunks configuration
 
 Step 0: Remove chan_pjsip to avoid conflicts
 
+Add a # in from of the chan_pjsip line
+Remove the # from the chan_sip line
+
 `cd /etc/asterisk`\
 `vi modules.conf`
+
+Add noload=chan_pjsip.so\
+Remove the # from noload=chan_sip.sip
+
+This will make the chan_sip the standard SIP channel. While it is deprecated chan_sip is by far the most used SIP channel for Asterisk
 
 Step 1: Move the sample file to sip.conf.default
 
