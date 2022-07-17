@@ -52,11 +52,11 @@ Step 6: Stop the Asterisk process using:
 
 Step 7: To start Asterisk in background use:
 
-`asterisk`
+`/sbin/asterisk`
 
 Step 8: To connect to the Asterisk Console running on background use
 
-`asterisk -r`
+`/sbin/asterisk -r`
 
 Solving problems
 
