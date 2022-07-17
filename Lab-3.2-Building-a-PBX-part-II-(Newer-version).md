@@ -55,7 +55,7 @@ Generate an incoming call from the page, it should ring your SIP phone.
 Include the extension you have registered in the SIP provider defined in the Lab 3.1 as show below 
 
 _[general]_\
-_register=>1010:supersecret@sip.flagonc.com:5600/9999_
+_register=>**1010**:supersecret@sip.flagonc.com:5600/9999_
 
 Use any Caller ID you want. (e.g Flavio 1010)
 
