@@ -2,9 +2,7 @@ This labs are part of the training Complete Asterisk Training at www.udemy.com
 
 SIP Extensions and trunks configuration
 
-> Note: I have made two modifications in the script since the video. I have changed from bindaddr to udpbindaddr. In the peer channel I have changed from secret to remotesecret. In later versions, this options have changed, the old options still works (the lab worked just fine), but this seem to be the most correct configuration.
-
-Step 0: Remove chan_pjsip to avoid conflicts
+Step 1: Remove chan_pjsip to avoid conflicts
 
 Add a # in from of the chan_pjsip line
 Remove the # from the chan_sip line
@@ -17,12 +15,12 @@ Remove the # from noload=chan_sip.sip
 
 This will make the chan_sip the standard SIP channel. While it is deprecated chan_sip is by far the most used SIP channel for Asterisk
 
-Step 1: Move the sample file to sip.conf.default
+Step 2: Move the sample file to sip.conf.default
 
 `cd /etc/asterisk`\
 `mv sip.conf sip.conf.default`
 
-Step 2: Configure the general options in the file /etc/asterisk/sip.conf
+Step 3: Configure the general options in the file /etc/asterisk/sip.conf
 
 Use your favorite editor to include the following lines in the beggining of the file
 
@@ -34,7 +32,7 @@ Use your favorite editor to include the following lines in the beggining of the 
 `alwaysauthreject=yes`\
 `allowguest=no`
 
-Step 3: Configure your SIP extensions
+Step 4: Configure your SIP extensions
 
 `[phone1]`\
 `type=friend`\
@@ -52,11 +50,11 @@ Step 3: Configure your SIP extensions
 `directmedia=no`\
 `context=from-internal`
 
-Step 4: Configure your softphones as explained in the corresponding lecture
+Step 5: Configure your softphones as explained in the corresponding lecture
 
 There are many options for softphones. Recently I've switched to MicroSIP, easy to install and run but limited to Windows. Zoiper is available for MAC, Windows, Linux, Android and iPhone. You can use one phone in the desktop and other in the mobile. Pay attention to disable stun in the phones. Stun will make the phones take the external IP address of your router causing problems.  
 
-Step 5: Configure your SIP trunk
+Step 6: Configure your SIP trunk
 
 Edit /etc/asterisk/sip.conf using your favorite editor
 
@@ -76,13 +74,13 @@ At the end of the general section include the following lines. Please use a diff
 `fromdomain=sip.flagonc.com`\
 `context=from-siptrunk`
 
-Step 5: Check the creation of the extensions and trunks using
+Step 7: Check the creation of the extensions and trunks using
 
 `sip reload`\
 `sip show peers`\
 `sip show registry`
 
-Step 6: Troubleshooting (if things don't work)
+Step 8: Troubleshooting (if things don't work)
 
 If you can't receive a call. 
 
