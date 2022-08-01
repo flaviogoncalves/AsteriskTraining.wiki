@@ -44,7 +44,7 @@ Step 5: Compile Asterisk
 
 Step 6: Test if Asterisk is running
 
-`asterisk –vvvvvvvvgc`
+`/usr/sbin/asterisk –vvvvvvvvgc`
 
 Step 6: Stop the Asterisk process using:
 
@@ -52,11 +52,11 @@ Step 6: Stop the Asterisk process using:
 
 Step 7: To start Asterisk in background use:
 
-`/sbin/asterisk`
+`/usr/sbin/asterisk`
 
 Step 8: To connect to the Asterisk Console running on background use
 
-`/sbin/asterisk -r`
+`/usr/sbin/asterisk -r`
 
 Solving problems
 
