@@ -30,6 +30,8 @@ Step 4: Install chan_sip, it is deprecated, but still widely used.
 
 Use the command:
 
+`cd asterisk-19-<complete_with_the_name_where_asterisk_was_decompressed>`\
+`./configure`\
 `make menuselect`
 
 and select the channel chan_sip in the menu. 
@@ -38,8 +40,6 @@ and select the channel chan_sip in the menu.
 
 Step 5: Compile Asterisk
 
-`cd asterisk-19-<complete_with_the_name_where_asterisk_was_decompressed>`\
-`./configure`\
 `make && make install && make config && make samples`
 
 Step 6: Test if Asterisk is running
