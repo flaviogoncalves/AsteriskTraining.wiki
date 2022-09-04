@@ -61,7 +61,7 @@ Edit /etc/asterisk/sip.conf using your favorite editor
 At the end of the general section include the following lines. Please use a different user as the trunk username than 1010, many people can be using the same trunk number. There are trunk usernames from 1010 to 1040 with the same password.
 
 `[general]`\
-`register=>1010:supersecret@sip.flagonc.com:5600/9999`
+`register=>1010:supersecret@sip.voip.school:5600/9999`
 
 `[siptrunk]`\
 `type=peer`\
@@ -69,9 +69,9 @@ At the end of the general section include the following lines. Please use a diff
 `remotesecret=supersecret`\
 `port=5600`\
 `insecure=invite`\
-`host=sip.flagonc.com`\
+`host=sip.voip.school`\
 `fromuser=1010`\
-`fromdomain=sip.flagonc.com`\
+`fromdomain=sip.voip.school`\
 `context=from-siptrunk`
 
 Step 7: Check the creation of the extensions and trunks using
@@ -87,7 +87,7 @@ If you can't receive a call.
 0 - Check if you have mistakenly used 5060 instead of 5600\
 1 - Check if you are registered using (sip show registry)\
 2 - Try a different trunk username (1011 to 1040) pick one\
-3 - Check if you have connectivity, ping sip.flagonc.com from the command line\
+3 - Check if you have connectivity, ping sip.voip.school from the command line\
 4 - Enable verbose 15 and check the logs in the console (core set verbose 15)\
 5 - Enable SIP debuging (sip set debug on) and check if the call is arriving at your server.
 
