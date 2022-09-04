@@ -48,16 +48,24 @@ Step 4 - Testing incoming calls
  
 To test incoming calls is a little harder. We will need to simulate an incoming call. I have in my server a click to call application. To generate an incoming call, go to:
 
-http://sip.flagonc.com
+http://sip.voip.school
 
 Generate an incoming call from the page, it should ring your SIP phone. 
 
 Include the extension you have registered in the SIP provider defined in the Lab 3.1 as show below 
 
 _[general]_\
-_register=>**1010**:supersecret@sip.flagonc.com:5600/9999_
+_register=>**1010**:supersecret@sip.voip.school:5600/9999_
 
 Use any Caller ID you want. (e.g Flavio 1010)
 
 ![image](https://user-images.githubusercontent.com/4958202/179411553-93d44f20-b1e0-46e3-bf8b-d4cf8ba2f840.png)
+
+Troubleshooting
+
+If you are no receiving the calls,
+
+Solution 1: Please try to generate the call very quickly after a sip reload. There are more than one student registered as 1010 ansd the last to register remove the other registrations. 
+
+Solution 2: Rather than registering with the user 1010, try with another such as 1011 or 1012 and so on. The passwords are the same. 
 
