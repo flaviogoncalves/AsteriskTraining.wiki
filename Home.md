@@ -10,8 +10,7 @@ Welcome to the AsteriskTraining wiki!
 [Lab 7 - IPTABLES and FAIL2BAN](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-7---Configuring-IPTABLES-and-FAIL2BAN)\
 [Demo CDRs in MySQL](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Demo---Installing-unixODBC,-MySQL-connector-and-cdr_adaptive_odbc)
 
-
-Technical Support Policy: This is a low cost online training. It is not feasible to expend hours troubleshooting student desktops and their local area networks using remote access. If you need this type of assistance, search for a classroom training. These are the suggested labs. They were created, tested and demonstrated to help with your learning. There is a small chance for labs to not not work in your environment, mainly if you are using different operating systems and versions. My only guarantee is, the labs are free of bugs as demonstrated. If you found a bug in the instructions, please report and I will fix it ASAP. Tech support is restricted to the scope of labs, and will also be restricted to answer questions posted on Udemy. 
+Technical support is restricted to the scope of the labs. 
 
 These labs are part of the training Complete Asterisk Training at www.udemy.com
 
