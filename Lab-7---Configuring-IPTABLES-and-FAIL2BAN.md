@@ -47,8 +47,8 @@ Step 6 - The last rule has to be a drop
 
 Step 7 - Save the rules and restart iptables
 
-`sudo iptables-save >/etc/iptables/rules.v4`
-`sudo /etc/init.d/netfilter-persistent restart
+`sudo iptables-save >/etc/iptables/rules.v4`\
+`sudo /etc/init.d/netfilter-persistent restart`
 
 # Part II - Installing Fail2Ban
 
@@ -70,7 +70,7 @@ Add the following lines to activate fail2ban for ssh and asterisk
 
 Step 3 - Restart fail2ban 
 
-/etc/init.d/fail2ban restart
+`/etc/init.d/fail2ban restart`
 
 Step 4 - Verify
 
