@@ -1,4 +1,4 @@
-This labs are part of the training Complete Asterisk Training at www.udemy.com
+This labs are part of the training Complete Asterisk Training at [voip.school](https://www.voip.school/p/complete-asterisk-training)
 
 SIP Extensions and trunks configuration
 
