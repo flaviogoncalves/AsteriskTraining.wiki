@@ -1,6 +1,6 @@
 Welcome to the AsteriskTraining wiki!
 
-[Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1--Install-Asterisk-16-(Current))\
+[Lab 1 - Installation](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-1---Asterisk-16-on-Ubuntu-18.04)\
 [Lab 3.1 - Extensions and SIP Trunks](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.1---Building-a-PBX-part-I)\
 [Lab 3.2 - Dialplan](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.2---Building-a-PBX-part-II)\
 [Lab 3.3 - IVR,Conf,Voicemail](https://github.com/flaviogoncalves/AsteriskTraining/wiki/Lab-3.3-IVR,-Conference-and-VoiceMail)\
