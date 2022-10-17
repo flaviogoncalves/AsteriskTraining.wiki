@@ -1,4 +1,4 @@
-These labs are part of the training Complete Asterisk Training at www.udemy.com, 
+These labs are part of the training Complete Asterisk Training at [voip.school](https://www.voip.school)
 
 Online Trainings
 Complete Asterisk Training Coupon http://bit.ly/2E6U7fP/
@@ -34,21 +34,32 @@ Step 4: Compile Asterisk
 
 `cd asterisk-16-<complete_with_the_name_where_asterisk_was_decompressed>`\
 `./configure`\
+
+Step 5 (optional): Add the application Macro (Useful if you will follow the video rather then the text labs)
+
+`make menuselect`
+
+Select the application **macro** to compile.
+
+![image](https://user-images.githubusercontent.com/4958202/196203328-25eaa00d-33b9-49f7-a11d-0d242205eb5c.png)
+
+Step 6: Compile Asterisk
+
 `make && make install && make config && make samples`
 
-Step 5: Test if Asterisk is running
+Step 7: Test if Asterisk is running
 
 `asterisk –vvvvvvvvgc`
 
-Step 6: Stop the Asterisk process using:
+Step 8: Stop the Asterisk process using:
 
 `cli>core stop now`
 
-Step 7: To start Asterisk in background use:
+Step 9: To start Asterisk in background use:
 
 `asterisk`
 
-Step 8: To connect to the Asterisk Console running on background use
+Step 10: To connect to the Asterisk Console running on background use
 
 `asterisk -r`
 
