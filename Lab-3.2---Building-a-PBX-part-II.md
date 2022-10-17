@@ -1,5 +1,4 @@
-These labs are part of the training Complete Asterisk Training at www.udemy.com, attend using our [discounted coupon](
-https://www.udemy.com/building-a-complete-pbx-with-asterisk/?couponCode=GITHUB2018)
+These labs are part of the training Complete Asterisk Training at [VoIP School](
 
 Configuring a dial plan
 
