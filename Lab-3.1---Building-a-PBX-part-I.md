@@ -56,7 +56,7 @@ Step 4: Configure your softphones as explained in the corresponding lecture
 
 If you want to use the versions originally shown in the videos, the links are below. I did my best to assure the links do not have viruses or malware. You may retest if you want in the link https://opentip.kaspersky.com/.
 
-[X-Lite 5](https://github.com/flaviogoncalves/AsteriskTraining/blob/master/X-Lite_5.8.3_102651.exe)
+[X-Lite 5](https://github.com/flaviogoncalves/AsteriskTraining/blob/master/X-Lite_5.8.3_102651.exe)\
 [Zoiper 3](https://github.com/flaviogoncalves/AsteriskTraining/blob/master/Zoiper_Free_3.15_Setup.exe)
 
 These versions are quite old, but they are tested and validated. 
