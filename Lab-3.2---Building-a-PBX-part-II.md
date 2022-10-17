@@ -1,4 +1,4 @@
-These labs are part of the training Complete Asterisk Training at [VoIP School](
+These labs are part of the training Complete Asterisk Training at [voip.school](https://www.voip.school/p/complete-asterisk-training)
 
 Configuring a dial plan
 
