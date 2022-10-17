@@ -43,6 +43,10 @@ Select the application **macro** to compile.
 
 ![image](https://user-images.githubusercontent.com/4958202/196203328-25eaa00d-33b9-49f7-a11d-0d242205eb5c.png)
 
+Step 5a (optional): If you are going to use Asterisk 18, 19, please add the channel driver chan_sip. For Asterisk 16 it is installed by default. 
+
+![image](https://user-images.githubusercontent.com/4958202/196235765-7645c58b-51a0-4aff-8320-94d38e9c2ec3.png)
+
 Step 6: Compile Asterisk
 
 `make && make install && make config && make samples`
