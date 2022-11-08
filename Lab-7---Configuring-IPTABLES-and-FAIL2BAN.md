@@ -58,7 +58,7 @@ Step 1 - Installing Fail2Ban
 
 Step 2 - Activate fail2ban for Asterisk and SSH
 
-`sudo vi /etc/fail2ban/jails.d/defaults-debian.conf`
+`sudo vi /etc/fail2ban/jail.d/defaults-debian.conf`
 
 Add the following lines to activate fail2ban for ssh and asterisk
 
