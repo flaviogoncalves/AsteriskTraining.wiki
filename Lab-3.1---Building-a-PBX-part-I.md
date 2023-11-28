@@ -65,8 +65,8 @@ Other Free Softphones known to work:
 
 [Windows - Microsip](https://www.microsip.org/) - Can even open several windows, I love it!\
 [Windows - Blink](https://icanblink.com/) - Support for TLS, messaging and several advanced features\
-[Mac - Telephone] (https://apps.apple.com/br/app/telephone/id406825478?mt=12) - Best free softphone for Mac\
-[Windows/Mac/Linux/iOS/Android - Zoiper] (https://www.zoiper.com/) - Best multi-platform softphone
+[Mac - Telephone](https://apps.apple.com/br/app/telephone/id406825478?mt=12) - Best free softphone for Mac\
+[Windows/Mac/Linux/iOS/Android - Zoiper](https://www.zoiper.com/) - Best multi-platform softphone
 
 Step 5: Configure your SIP trunk
 
