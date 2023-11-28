@@ -59,9 +59,14 @@ If you want to use the versions originally shown in the videos, the links are be
 [X-Lite 5](https://github.com/flaviogoncalves/AsteriskTraining/blob/master/X-Lite_5.8.3_102651.exe)\
 [Zoiper 3](https://github.com/flaviogoncalves/AsteriskTraining/blob/master/Zoiper_Free_3.15_Setup.exe)
 
-These versions are quite old, but they are tested and validated. 
+Unfortunately X-Lite (2023-11-28) does not run anymore, it is expired. My recommendation for the training is to use Zoiper 5 in the desktop and another Zoiper 5 in the Mobile. Zoiper 5 runs on Mac, Linux and Windows. If you are running Linux, Mac, Andoid or iOS you can use Zoiper5, adjust the sections of the file sip.conf accordingly.
 
-If you are running Linux, Mac, Andoid or iOS you can use Zoiper5, adjust the sections of the file sip.conf accordingly.
+Other Free Softphones known to work:
+
+[Windows - Microsip](https://www.microsip.org/) - Can even open several windows, I love it!
+[Windows - Blink](https://icanblink.com/) - Support for TLS, messaging and several advanced features
+[Mac - Telephone] (https://apps.apple.com/br/app/telephone/id406825478?mt=12) - Best free softphone for Mac
+[Windows/Mac/Linux/iOS/Android - Zoiper] (https://www.zoiper.com/) - Best multi-platform softphone
 
 Step 5: Configure your SIP trunk
 
