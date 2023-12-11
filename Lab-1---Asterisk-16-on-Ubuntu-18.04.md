@@ -18,8 +18,8 @@ Step 2: Install the dependencies
 Step 3: Download the source code
 
 `cd /usr/src`\
-`wget http://downloads.asterisk.org/pub/telephony/asterisk/asterisk-16-current.tar.gz`\
-`tar -xzvf asterisk-16-current.tar.gz`
+`wget https://downloads.asterisk.org/pub/telephony/asterisk/old-releases/asterisk-16.30.0.tar.gz`\
+`tar -xzvf asterisk-16.30.0.tar.gz`
 
 Step 4: Compile Asterisk
 
